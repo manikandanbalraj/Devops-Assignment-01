@@ -7,9 +7,7 @@ app = Flask(__name__)
 def home():
     return jsonify({
         "application": "DevOps Python Application For Assignment",
-        # "version": "1.0",
-        # Added version 1.1 to indicate an update or improvement in the application
-        "version": "1.1",
+        "version": "1.0",
         "status": "Currently this is Running"
     })
 
